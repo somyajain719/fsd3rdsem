@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Admin - Smart Canteen</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">
+        👨‍💼 Smart Canteen Admin
+    </div>
+
+    <nav>
+
+        <a href="index.html">Home</a>
+
+        <a href="menu.html">Menu</a>
+
+        <a href="orders.html">Orders</a>
+
+        <a href="admin.html">Admin</a>
+
+    </nav>
+
+</header>
+
+
+<main class="container">
+
+    <h1>📊 Admin Dashboard</h1>
+
+
+    <div class="dashboard">
+
+        <div class="stat-card">
+
+            <h3>Total Orders</h3>
+
+            <h2 id="totalOrders">
+                0
+            </h2>
+
+        </div>
+
+
+        <div class="stat-card">
+
+            <h3>Pending Orders</h3>
+
+            <h2 id="pendingOrders">
+                0
+            </h2>
+
+        </div>
+
+
+        <div class="stat-card">
+
+            <h3>Total Revenue</h3>
+
+            <h2>
+                ₹<span id="revenue">0</span>
+            </h2>
+
+        </div>
+
+    </div>
+
+
+    <h2>Add New Food</h2>
+
+    <div class="admin-form">
+
+        <input
+            id="foodName"
+            placeholder="Food name"
+        >
+
+        <input
+            id="foodPrice"
+            type="number"
+            placeholder="Price"
+        >
+
+        <select id="foodCategory">
+
+            <option value="Snacks">
+                Snacks
+            </option>
+
+            <option value="Meals">
+                Meals
+            </option>
+
+            <option value="Drinks">
+                Drinks
+            </option>
+
+        </select>
+
+        <button onclick="addFood()">
+            Add Food
+        </button>
+
+    </div>
+
+
+    <h2>Menu Management</h2>
+
+    <div id="adminMenu"></div>
+
+
+    <h2>Order Management</h2>
+
+    <div id="adminOrders"></div>
+
+</main>
+
+
+<script src="js/admin.js"></script>
+
+</body>
+
+</html>
